@@ -14,6 +14,18 @@
 	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>de</string>
+		<string>en</string>
+		<string>es</string>
+		<string>it</string>
+		<string>ro</string>
+		<string>ru</string>
+		<string>uk</string>
+		<string>vi</string>
+		<string>zh</string>
+	</array>
 	<key>CFBundleName</key>
 	<string>wqhub</string>
 	<key>CFBundlePackageType</key>
