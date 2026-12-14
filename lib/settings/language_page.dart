@@ -22,6 +22,7 @@ class _LanguagePageState extends State<LanguagePage> {
     'ro': 'Română',
     'ru': 'Русский',
     'uk': 'Українська',
+    'vi': 'Tiếng Việt',
     'zh': '中文 – 简体',
   };
   @override

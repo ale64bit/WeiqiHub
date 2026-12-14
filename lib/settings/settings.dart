@@ -192,9 +192,10 @@ class Settings {
   set locale(Locale loc) => prefs.setString(_locale, loc.languageCode);
 
   String _defaultLocale() {
-    final platformLoc = Locale(Platform.localeName);
+    final languageCode =
+        WidgetsBinding.instance.platformDispatcher.locale.languageCode;
     for (final loc in AppLocalizations.supportedLocales) {
-      if (loc.languageCode == platformLoc.languageCode) {
+      if (loc.languageCode == languageCode) {
         return loc.languageCode;
       }
     }
